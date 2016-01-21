@@ -7,7 +7,7 @@ The core component is the StyleableAddtionBase and the IStyleabeAdditionProvider
 # Example
 So lets say you would want to extend a Pane and a Stackpane with the same styleable properties.
 
-`public class MyPane extends IStyleableAddtionProvider`
+`public class MyPane extends IStyleableAddtionProvider
 {
 ...
 
